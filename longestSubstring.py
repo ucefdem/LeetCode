@@ -9,6 +9,4 @@ class Solution:
             j+=1
             vLets[l] = j
             if j-i > m: m = j-i
-            print(i,j)
-        if j-i>m : m=j-i
         return m
